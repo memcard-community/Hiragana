@@ -1,0 +1,1363 @@
+{
+  "schema_version": "1.0",
+  "collection": {
+    "id": "hiragana",
+    "name": "Hiragana → Romaji",
+    "version": "1.0.0",
+    "short_description": "Toàn bộ bảng chữ Hiragana — thanh âm, biến âm và âm ghép.",
+    "description": "Bảng chữ cái Hiragana đầy đủ: 46 thanh âm (seion), 25 biến âm đục/bán đục (dakuon が・ざ・だ・ば, handakuon ぱ) và 33 âm ghép (yōon với ゃ・ゅ・ょ). Thẻ chia theo từng hàng. Mặt trước: chữ hiragana; mặt sau: romaji (Hepburn); notes: mẹo nhận mặt chữ, không tiết lộ cách đọc; example: từ ví dụ kèm nghĩa tiếng Việt.",
+    "category": "languages",
+    "language": {
+      "front": "ja",
+      "back": "vi"
+    },
+    "author": {
+      "name": "Tuan Nguyen",
+      "contact": "nguyentuanit96@gmail.com"
+    },
+    "tags": [
+      "japanese",
+      "hiragana",
+      "kana",
+      "alphabet",
+      "beginner",
+      "jlpt-n5"
+    ],
+    "license": "CC-BY-4.0",
+    "created_at": "2026-07-28T00:00:00Z"
+  },
+  "card_schema": {
+    "front": {
+      "type": "string",
+      "required": true,
+      "description": "Mặt trước flashcard — chữ hiragana."
+    },
+    "back": {
+      "type": "string",
+      "required": true,
+      "description": "Mặt sau flashcard — cách đọc romaji theo hệ Hepburn."
+    },
+    "notes": {
+      "type": "string",
+      "required": false,
+      "description": "Ghi chú nhận mặt chữ — số nét, chữ dễ nhầm, mức độ hiếm gặp. Hiển thị cùng đề bài nên tuyệt đối không gợi ý cách đọc."
+    },
+    "example": {
+      "type": "string",
+      "required": false,
+      "description": "Từ ví dụ chứa chữ này, kèm romaji và nghĩa tiếng Việt. Chỉ hiển thị ở bước Từ mới, sau khi đã lộ đáp án."
+    },
+    "tags": {
+      "type": "array<string>",
+      "required": false,
+      "description": "Nhãn phân loại: bộ chữ (hiragana), nhóm âm (seion/dakuon/handakuon/yoon), hàng (hang-a…, yoon-kya…)."
+    }
+  },
+  "folder_schema": [
+    {
+      "key": "hang-a",
+      "name": "Hàng あ (あ行)"
+    },
+    {
+      "key": "hang-ka",
+      "name": "Hàng か (か行)"
+    },
+    {
+      "key": "hang-sa",
+      "name": "Hàng さ (さ行)"
+    },
+    {
+      "key": "hang-ta",
+      "name": "Hàng た (た行)"
+    },
+    {
+      "key": "hang-na",
+      "name": "Hàng な (な行)"
+    },
+    {
+      "key": "hang-ha",
+      "name": "Hàng は (は行)"
+    },
+    {
+      "key": "hang-ma",
+      "name": "Hàng ま (ま行)"
+    },
+    {
+      "key": "hang-ya",
+      "name": "Hàng や (や行)"
+    },
+    {
+      "key": "hang-ra",
+      "name": "Hàng ら (ら行)"
+    },
+    {
+      "key": "hang-wa",
+      "name": "Hàng わ (わ行) + ん"
+    },
+    {
+      "key": "hang-ga",
+      "name": "Hàng が (が行) — dakuon"
+    },
+    {
+      "key": "hang-za",
+      "name": "Hàng ざ (ざ行) — dakuon"
+    },
+    {
+      "key": "hang-da",
+      "name": "Hàng だ (だ行) — dakuon"
+    },
+    {
+      "key": "hang-ba",
+      "name": "Hàng ば (ば行) — dakuon"
+    },
+    {
+      "key": "hang-pa",
+      "name": "Hàng ぱ (ぱ行) — handakuon"
+    },
+    {
+      "key": "yoon-kya",
+      "name": "Âm ghép きゃ・きゅ・きょ"
+    },
+    {
+      "key": "yoon-gya",
+      "name": "Âm ghép ぎゃ・ぎゅ・ぎょ"
+    },
+    {
+      "key": "yoon-sha",
+      "name": "Âm ghép しゃ・しゅ・しょ"
+    },
+    {
+      "key": "yoon-ja",
+      "name": "Âm ghép じゃ・じゅ・じょ"
+    },
+    {
+      "key": "yoon-cha",
+      "name": "Âm ghép ちゃ・ちゅ・ちょ"
+    },
+    {
+      "key": "yoon-nya",
+      "name": "Âm ghép にゃ・にゅ・にょ"
+    },
+    {
+      "key": "yoon-hya",
+      "name": "Âm ghép ひゃ・ひゅ・ひょ"
+    },
+    {
+      "key": "yoon-bya",
+      "name": "Âm ghép びゃ・びゅ・びょ"
+    },
+    {
+      "key": "yoon-pya",
+      "name": "Âm ghép ぴゃ・ぴゅ・ぴょ"
+    },
+    {
+      "key": "yoon-mya",
+      "name": "Âm ghép みゃ・みゅ・みょ"
+    },
+    {
+      "key": "yoon-rya",
+      "name": "Âm ghép りゃ・りゅ・りょ"
+    }
+  ],
+  "cards": [
+    {
+      "front": "あ",
+      "back": "a",
+      "notes": "Dễ nhầm với お — あ có nét ngang cắt qua đỉnh.",
+      "example": "あめ (ame) — mưa",
+      "folder": "hang-a",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-a"
+      ]
+    },
+    {
+      "front": "い",
+      "back": "i",
+      "notes": "2 nét rời nhau; dễ nhầm với り.",
+      "example": "いぬ (inu) — con chó",
+      "folder": "hang-a",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-a"
+      ]
+    },
+    {
+      "front": "う",
+      "back": "u",
+      "notes": "Dễ nhầm với ら.",
+      "example": "うみ (umi) — biển",
+      "folder": "hang-a",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-a"
+      ]
+    },
+    {
+      "front": "え",
+      "back": "e",
+      "notes": "Dễ nhầm với ん.",
+      "example": "えき (eki) — nhà ga",
+      "folder": "hang-a",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-a"
+      ]
+    },
+    {
+      "front": "お",
+      "back": "o",
+      "notes": "Dễ nhầm với あ — お có nét chấm bên phải.",
+      "example": "おかね (okane) — tiền",
+      "folder": "hang-a",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-a"
+      ]
+    },
+    {
+      "front": "か",
+      "back": "ka",
+      "notes": "3 nét; dễ nhầm với た.",
+      "example": "かさ (kasa) — cái ô",
+      "folder": "hang-ka",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ka"
+      ]
+    },
+    {
+      "front": "き",
+      "back": "ki",
+      "notes": "4 nét; dễ nhầm với さ.",
+      "example": "きって (kitte) — con tem",
+      "folder": "hang-ka",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ka"
+      ]
+    },
+    {
+      "front": "く",
+      "back": "ku",
+      "notes": "1 nét duy nhất.",
+      "example": "くつ (kutsu) — giày",
+      "folder": "hang-ka",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ka"
+      ]
+    },
+    {
+      "front": "け",
+      "back": "ke",
+      "notes": "3 nét; dễ nhầm với は và ほ.",
+      "example": "けさ (kesa) — sáng nay",
+      "folder": "hang-ka",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ka"
+      ]
+    },
+    {
+      "front": "こ",
+      "back": "ko",
+      "notes": "2 nét ngang rời; dễ nhầm với に.",
+      "example": "こども (kodomo) — trẻ con",
+      "folder": "hang-ka",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ka"
+      ]
+    },
+    {
+      "front": "さ",
+      "back": "sa",
+      "notes": "Dễ nhầm với き (ít hơn một nét ngang) và với ち (cong ngược chiều).",
+      "example": "さかな (sakana) — con cá",
+      "folder": "hang-sa",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-sa"
+      ]
+    },
+    {
+      "front": "し",
+      "back": "shi",
+      "notes": "1 nét duy nhất; dễ nhầm với つ.",
+      "example": "しごと (shigoto) — công việc",
+      "folder": "hang-sa",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-sa"
+      ]
+    },
+    {
+      "front": "す",
+      "back": "su",
+      "notes": "Dễ nhầm với む.",
+      "example": "すし (sushi) — món sushi",
+      "folder": "hang-sa",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-sa"
+      ]
+    },
+    {
+      "front": "せ",
+      "back": "se",
+      "notes": "3 nét; dễ nhầm với さ.",
+      "example": "せんせい (sensei) — giáo viên",
+      "folder": "hang-sa",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-sa"
+      ]
+    },
+    {
+      "front": "そ",
+      "back": "so",
+      "notes": "Nét gấp khúc; dễ nhầm với ろ.",
+      "example": "そら (sora) — bầu trời",
+      "folder": "hang-sa",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-sa"
+      ]
+    },
+    {
+      "front": "た",
+      "back": "ta",
+      "notes": "4 nét; dễ nhầm với な.",
+      "example": "たまご (tamago) — quả trứng",
+      "folder": "hang-ta",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ta"
+      ]
+    },
+    {
+      "front": "ち",
+      "back": "chi",
+      "notes": "Dễ nhầm với さ — ち cong ngược chiều.",
+      "example": "ちず (chizu) — bản đồ",
+      "folder": "hang-ta",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ta"
+      ]
+    },
+    {
+      "front": "つ",
+      "back": "tsu",
+      "notes": "1 nét cong; dễ nhầm với し.",
+      "example": "つくえ (tsukue) — cái bàn",
+      "folder": "hang-ta",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ta"
+      ]
+    },
+    {
+      "front": "て",
+      "back": "te",
+      "notes": "1 nét; dễ nhầm với そ.",
+      "example": "てがみ (tegami) — lá thư",
+      "folder": "hang-ta",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ta"
+      ]
+    },
+    {
+      "front": "と",
+      "back": "to",
+      "notes": "2 nét; dễ nhầm với て.",
+      "example": "とけい (tokei) — đồng hồ",
+      "folder": "hang-ta",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ta"
+      ]
+    },
+    {
+      "front": "な",
+      "back": "na",
+      "notes": "4 nét; dễ nhầm với た.",
+      "example": "なつ (natsu) — mùa hè",
+      "folder": "hang-na",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-na"
+      ]
+    },
+    {
+      "front": "に",
+      "back": "ni",
+      "notes": "3 nét; dễ nhầm với こ.",
+      "example": "にく (niku) — thịt",
+      "folder": "hang-na",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-na"
+      ]
+    },
+    {
+      "front": "ぬ",
+      "back": "nu",
+      "notes": "Có vòng ở nét cuối; dễ nhầm với め.",
+      "example": "ぬの (nuno) — vải",
+      "folder": "hang-na",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-na"
+      ]
+    },
+    {
+      "front": "ね",
+      "back": "ne",
+      "notes": "Có vòng ở nét cuối; dễ nhầm với れ và わ.",
+      "example": "ねこ (neko) — con mèo",
+      "folder": "hang-na",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-na"
+      ]
+    },
+    {
+      "front": "の",
+      "back": "no",
+      "notes": "1 nét duy nhất.",
+      "example": "のみもの (nomimono) — đồ uống",
+      "folder": "hang-na",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-na"
+      ]
+    },
+    {
+      "front": "は",
+      "back": "ha",
+      "notes": "Dễ nhầm với ほ và け.",
+      "example": "はな (hana) — hoa",
+      "folder": "hang-ha",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ha"
+      ]
+    },
+    {
+      "front": "ひ",
+      "back": "hi",
+      "notes": "1 nét duy nhất.",
+      "example": "ひと (hito) — người",
+      "folder": "hang-ha",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ha"
+      ]
+    },
+    {
+      "front": "ふ",
+      "back": "fu",
+      "notes": "4 nét rời.",
+      "example": "ふゆ (fuyu) — mùa đông",
+      "folder": "hang-ha",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ha"
+      ]
+    },
+    {
+      "front": "へ",
+      "back": "he",
+      "notes": "1 nét, chữ ít nét nhất bảng.",
+      "example": "へや (heya) — căn phòng",
+      "folder": "hang-ha",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ha"
+      ]
+    },
+    {
+      "front": "ほ",
+      "back": "ho",
+      "notes": "Dễ nhầm với は — ほ có thêm một nét ngang.",
+      "example": "ほし (hoshi) — ngôi sao",
+      "folder": "hang-ha",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ha"
+      ]
+    },
+    {
+      "front": "ま",
+      "back": "ma",
+      "notes": "Dễ nhầm với も và は.",
+      "example": "まど (mado) — cửa sổ",
+      "folder": "hang-ma",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ma"
+      ]
+    },
+    {
+      "front": "み",
+      "back": "mi",
+      "notes": "2 nét.",
+      "example": "みず (mizu) — nước",
+      "folder": "hang-ma",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ma"
+      ]
+    },
+    {
+      "front": "む",
+      "back": "mu",
+      "notes": "Dễ nhầm với す.",
+      "example": "むし (mushi) — côn trùng",
+      "folder": "hang-ma",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ma"
+      ]
+    },
+    {
+      "front": "め",
+      "back": "me",
+      "notes": "Không có vòng ở nét cuối; dễ nhầm với ぬ.",
+      "example": "めがね (megane) — kính mắt",
+      "folder": "hang-ma",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ma"
+      ]
+    },
+    {
+      "front": "も",
+      "back": "mo",
+      "notes": "Dễ nhầm với ま — も có nét móc kéo dài.",
+      "example": "もり (mori) — rừng",
+      "folder": "hang-ma",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ma"
+      ]
+    },
+    {
+      "front": "や",
+      "back": "ya",
+      "notes": "Chú ý phân biệt với bản nhỏ ゃ.",
+      "example": "やま (yama) — núi",
+      "folder": "hang-ya",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ya"
+      ]
+    },
+    {
+      "front": "ゆ",
+      "back": "yu",
+      "notes": "Chú ý phân biệt với bản nhỏ ゅ.",
+      "example": "ゆき (yuki) — tuyết",
+      "folder": "hang-ya",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ya"
+      ]
+    },
+    {
+      "front": "よ",
+      "back": "yo",
+      "notes": "Chú ý phân biệt với bản nhỏ ょ.",
+      "example": "よる (yoru) — buổi tối",
+      "folder": "hang-ya",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ya"
+      ]
+    },
+    {
+      "front": "ら",
+      "back": "ra",
+      "notes": "Dễ nhầm với う.",
+      "example": "らいねん (rainen) — năm sau",
+      "folder": "hang-ra",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ra"
+      ]
+    },
+    {
+      "front": "り",
+      "back": "ri",
+      "notes": "2 nét rời; dễ nhầm với い.",
+      "example": "りんご (ringo) — quả táo",
+      "folder": "hang-ra",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ra"
+      ]
+    },
+    {
+      "front": "る",
+      "back": "ru",
+      "notes": "Có vòng ở nét cuối; dễ nhầm với ろ.",
+      "example": "るす (rusu) — vắng nhà",
+      "folder": "hang-ra",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ra"
+      ]
+    },
+    {
+      "front": "れ",
+      "back": "re",
+      "notes": "Dễ nhầm với ね và わ.",
+      "example": "れきし (rekishi) — lịch sử",
+      "folder": "hang-ra",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ra"
+      ]
+    },
+    {
+      "front": "ろ",
+      "back": "ro",
+      "notes": "Không có vòng ở nét cuối; dễ nhầm với る và そ.",
+      "example": "ろく (roku) — số sáu",
+      "folder": "hang-ra",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-ra"
+      ]
+    },
+    {
+      "front": "わ",
+      "back": "wa",
+      "notes": "Dễ nhầm với ね và れ.",
+      "example": "わたし (watashi) — tôi",
+      "folder": "hang-wa",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-wa"
+      ]
+    },
+    {
+      "front": "を",
+      "back": "wo (o)",
+      "example": "ほんを よむ (hon o yomu) — đọc sách",
+      "folder": "hang-wa",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-wa"
+      ]
+    },
+    {
+      "front": "ん",
+      "back": "n",
+      "notes": "Dễ nhầm với え.",
+      "example": "ほん (hon) — quyển sách",
+      "folder": "hang-wa",
+      "tags": [
+        "hiragana",
+        "seion",
+        "hang-wa"
+      ]
+    },
+    {
+      "front": "が",
+      "back": "ga",
+      "example": "がっこう (gakkou) — trường học",
+      "folder": "hang-ga",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-ga"
+      ]
+    },
+    {
+      "front": "ぎ",
+      "back": "gi",
+      "example": "ぎんこう (ginkou) — ngân hàng",
+      "folder": "hang-ga",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-ga"
+      ]
+    },
+    {
+      "front": "ぐ",
+      "back": "gu",
+      "example": "ぐあい (guai) — tình trạng sức khoẻ",
+      "folder": "hang-ga",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-ga"
+      ]
+    },
+    {
+      "front": "げ",
+      "back": "ge",
+      "example": "げんき (genki) — khoẻ mạnh",
+      "folder": "hang-ga",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-ga"
+      ]
+    },
+    {
+      "front": "ご",
+      "back": "go",
+      "example": "ごはん (gohan) — cơm",
+      "folder": "hang-ga",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-ga"
+      ]
+    },
+    {
+      "front": "ざ",
+      "back": "za",
+      "example": "ざっし (zasshi) — tạp chí",
+      "folder": "hang-za",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-za"
+      ]
+    },
+    {
+      "front": "じ",
+      "back": "ji",
+      "example": "じかん (jikan) — thời gian",
+      "folder": "hang-za",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-za"
+      ]
+    },
+    {
+      "front": "ず",
+      "back": "zu",
+      "example": "みず (mizu) — nước",
+      "folder": "hang-za",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-za"
+      ]
+    },
+    {
+      "front": "ぜ",
+      "back": "ze",
+      "example": "ぜんぶ (zenbu) — toàn bộ",
+      "folder": "hang-za",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-za"
+      ]
+    },
+    {
+      "front": "ぞ",
+      "back": "zo",
+      "example": "ぞう (zou) — con voi",
+      "folder": "hang-za",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-za"
+      ]
+    },
+    {
+      "front": "だ",
+      "back": "da",
+      "example": "だいがく (daigaku) — trường đại học",
+      "folder": "hang-da",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-da"
+      ]
+    },
+    {
+      "front": "ぢ",
+      "back": "ji (di)",
+      "notes": "Rất hiếm, chủ yếu gặp trong từ ghép hoặc khi lặp âm.",
+      "example": "はなぢ (hanaji) — chảy máu cam",
+      "folder": "hang-da",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-da"
+      ]
+    },
+    {
+      "front": "づ",
+      "back": "zu (du)",
+      "notes": "Rất hiếm, chủ yếu gặp trong từ ghép.",
+      "example": "つづく (tsuzuku) — tiếp tục",
+      "folder": "hang-da",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-da"
+      ]
+    },
+    {
+      "front": "で",
+      "back": "de",
+      "example": "でんわ (denwa) — điện thoại",
+      "folder": "hang-da",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-da"
+      ]
+    },
+    {
+      "front": "ど",
+      "back": "do",
+      "example": "どようび (doyoubi) — thứ Bảy",
+      "folder": "hang-da",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-da"
+      ]
+    },
+    {
+      "front": "ば",
+      "back": "ba",
+      "example": "ばんごはん (bangohan) — bữa tối",
+      "folder": "hang-ba",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-ba"
+      ]
+    },
+    {
+      "front": "び",
+      "back": "bi",
+      "example": "びん (bin) — cái chai",
+      "folder": "hang-ba",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-ba"
+      ]
+    },
+    {
+      "front": "ぶ",
+      "back": "bu",
+      "example": "ぶた (buta) — con lợn",
+      "folder": "hang-ba",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-ba"
+      ]
+    },
+    {
+      "front": "べ",
+      "back": "be",
+      "example": "べんとう (bentou) — cơm hộp",
+      "folder": "hang-ba",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-ba"
+      ]
+    },
+    {
+      "front": "ぼ",
+      "back": "bo",
+      "example": "ぼうし (boushi) — cái mũ",
+      "folder": "hang-ba",
+      "tags": [
+        "hiragana",
+        "dakuon",
+        "hang-ba"
+      ]
+    },
+    {
+      "front": "ぱ",
+      "back": "pa",
+      "example": "いっぱい (ippai) — đầy, nhiều",
+      "folder": "hang-pa",
+      "tags": [
+        "hiragana",
+        "handakuon",
+        "hang-pa"
+      ]
+    },
+    {
+      "front": "ぴ",
+      "back": "pi",
+      "example": "えんぴつ (enpitsu) — bút chì",
+      "folder": "hang-pa",
+      "tags": [
+        "hiragana",
+        "handakuon",
+        "hang-pa"
+      ]
+    },
+    {
+      "front": "ぷ",
+      "back": "pu",
+      "example": "きっぷ (kippu) — vé",
+      "folder": "hang-pa",
+      "tags": [
+        "hiragana",
+        "handakuon",
+        "hang-pa"
+      ]
+    },
+    {
+      "front": "ぺ",
+      "back": "pe",
+      "example": "ぺらぺら (perapera) — lưu loát",
+      "folder": "hang-pa",
+      "tags": [
+        "hiragana",
+        "handakuon",
+        "hang-pa"
+      ]
+    },
+    {
+      "front": "ぽ",
+      "back": "po",
+      "example": "さんぽ (sanpo) — đi dạo",
+      "folder": "hang-pa",
+      "tags": [
+        "hiragana",
+        "handakuon",
+        "hang-pa"
+      ]
+    },
+    {
+      "front": "きゃ",
+      "back": "kya",
+      "example": "きゃく (kyaku) — khách",
+      "folder": "yoon-kya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-kya"
+      ]
+    },
+    {
+      "front": "きゅ",
+      "back": "kyu",
+      "example": "きゅう (kyuu) — số chín",
+      "folder": "yoon-kya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-kya"
+      ]
+    },
+    {
+      "front": "きょ",
+      "back": "kyo",
+      "example": "きょう (kyou) — hôm nay",
+      "folder": "yoon-kya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-kya"
+      ]
+    },
+    {
+      "front": "ぎゃ",
+      "back": "gya",
+      "example": "ぎゃく (gyaku) — ngược lại",
+      "folder": "yoon-gya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-gya"
+      ]
+    },
+    {
+      "front": "ぎゅ",
+      "back": "gyu",
+      "example": "ぎゅうにゅう (gyuunyuu) — sữa bò",
+      "folder": "yoon-gya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-gya"
+      ]
+    },
+    {
+      "front": "ぎょ",
+      "back": "gyo",
+      "example": "きんぎょ (kingyo) — cá vàng",
+      "folder": "yoon-gya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-gya"
+      ]
+    },
+    {
+      "front": "しゃ",
+      "back": "sha",
+      "example": "かいしゃ (kaisha) — công ty",
+      "folder": "yoon-sha",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-sha"
+      ]
+    },
+    {
+      "front": "しゅ",
+      "back": "shu",
+      "example": "しゅみ (shumi) — sở thích",
+      "folder": "yoon-sha",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-sha"
+      ]
+    },
+    {
+      "front": "しょ",
+      "back": "sho",
+      "example": "しょくどう (shokudou) — nhà ăn",
+      "folder": "yoon-sha",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-sha"
+      ]
+    },
+    {
+      "front": "じゃ",
+      "back": "ja",
+      "example": "じゃま (jama) — làm phiền, vướng",
+      "folder": "yoon-ja",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-ja"
+      ]
+    },
+    {
+      "front": "じゅ",
+      "back": "ju",
+      "example": "じゅぎょう (jugyou) — giờ học",
+      "folder": "yoon-ja",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-ja"
+      ]
+    },
+    {
+      "front": "じょ",
+      "back": "jo",
+      "example": "じょうず (jouzu) — giỏi",
+      "folder": "yoon-ja",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-ja"
+      ]
+    },
+    {
+      "front": "ちゃ",
+      "back": "cha",
+      "example": "おちゃ (ocha) — trà",
+      "folder": "yoon-cha",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-cha"
+      ]
+    },
+    {
+      "front": "ちゅ",
+      "back": "chu",
+      "example": "ちゅうい (chuui) — chú ý",
+      "folder": "yoon-cha",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-cha"
+      ]
+    },
+    {
+      "front": "ちょ",
+      "back": "cho",
+      "example": "ちょうど (choudo) — vừa đúng",
+      "folder": "yoon-cha",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-cha"
+      ]
+    },
+    {
+      "front": "にゃ",
+      "back": "nya",
+      "example": "こんにゃく (konnyaku) — thạch konnyaku",
+      "folder": "yoon-nya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-nya"
+      ]
+    },
+    {
+      "front": "にゅ",
+      "back": "nyu",
+      "example": "にゅういん (nyuuin) — nhập viện",
+      "folder": "yoon-nya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-nya"
+      ]
+    },
+    {
+      "front": "にょ",
+      "back": "nyo",
+      "example": "にょうぼう (nyoubou) — vợ (cách nói cũ)",
+      "folder": "yoon-nya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-nya"
+      ]
+    },
+    {
+      "front": "ひゃ",
+      "back": "hya",
+      "example": "ひゃく (hyaku) — một trăm",
+      "folder": "yoon-hya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-hya"
+      ]
+    },
+    {
+      "front": "ひゅ",
+      "back": "hyu",
+      "notes": "Ít gặp.",
+      "example": "ひゅうひゅう (hyuuhyuu) — tiếng gió rít",
+      "folder": "yoon-hya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-hya"
+      ]
+    },
+    {
+      "front": "ひょ",
+      "back": "hyo",
+      "example": "ひょう (hyou) — bảng biểu",
+      "folder": "yoon-hya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-hya"
+      ]
+    },
+    {
+      "front": "びゃ",
+      "back": "bya",
+      "example": "さんびゃく (sanbyaku) — ba trăm",
+      "folder": "yoon-bya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-bya"
+      ]
+    },
+    {
+      "front": "びゅ",
+      "back": "byu",
+      "notes": "Ít gặp.",
+      "example": "びゅうびゅう (byuubyuu) — tiếng gió thổi mạnh",
+      "folder": "yoon-bya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-bya"
+      ]
+    },
+    {
+      "front": "びょ",
+      "back": "byo",
+      "example": "びょういん (byouin) — bệnh viện",
+      "folder": "yoon-bya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-bya"
+      ]
+    },
+    {
+      "front": "ぴゃ",
+      "back": "pya",
+      "example": "ろっぴゃく (roppyaku) — sáu trăm",
+      "folder": "yoon-pya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-pya"
+      ]
+    },
+    {
+      "front": "ぴゅ",
+      "back": "pyu",
+      "notes": "Ít gặp.",
+      "example": "ぴゅうぴゅう (pyuupyuu) — tiếng gió rít",
+      "folder": "yoon-pya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-pya"
+      ]
+    },
+    {
+      "front": "ぴょ",
+      "back": "pyo",
+      "example": "はっぴょう (happyou) — phát biểu",
+      "folder": "yoon-pya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-pya"
+      ]
+    },
+    {
+      "front": "みゃ",
+      "back": "mya",
+      "example": "みゃく (myaku) — mạch đập",
+      "folder": "yoon-mya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-mya"
+      ]
+    },
+    {
+      "front": "みゅ",
+      "back": "myu",
+      "notes": "Gần như chỉ xuất hiện trong từ ngoại lai viết bằng katakana.",
+      "example": "ミュージック (myuujikku) — âm nhạc",
+      "folder": "yoon-mya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-mya"
+      ]
+    },
+    {
+      "front": "みょ",
+      "back": "myo",
+      "example": "みょうじ (myouji) — họ (tên họ)",
+      "folder": "yoon-mya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-mya"
+      ]
+    },
+    {
+      "front": "りゃ",
+      "back": "rya",
+      "example": "りゃくご (ryakugo) — từ viết tắt",
+      "folder": "yoon-rya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-rya"
+      ]
+    },
+    {
+      "front": "りゅ",
+      "back": "ryu",
+      "example": "りゅうがく (ryuugaku) — du học",
+      "folder": "yoon-rya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-rya"
+      ]
+    },
+    {
+      "front": "りょ",
+      "back": "ryo",
+      "example": "りょこう (ryokou) — du lịch",
+      "folder": "yoon-rya",
+      "tags": [
+        "hiragana",
+        "yoon",
+        "yoon-rya"
+      ]
+    }
+  ],
+  "progress": {
+    "include": false,
+    "entries": []
+  }
+}
